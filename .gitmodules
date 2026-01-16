@@ -1,0 +1,3 @@
+[submodule "yyid-gw-grql-be-ms"]
+	path = yyid-gw-grql-be-ms
+	url = https://github.com/ErrorDrivenDevops/yyid-gw-grql-be-ms.git
